@@ -1,0 +1,28 @@
+{
+  "name": "clipforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Automated video and podcast processing engine with silence removal, clip extraction, synced subtitles, CLI, and Web Studio.",
+  "packageManager": "pnpm@10.0.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @clipforge/api --filter @clipforge/web dev",
+    "dev:api": "pnpm --filter @clipforge/api dev",
+    "dev:web": "pnpm --filter @clipforge/web dev",
+    "build": "pnpm --filter @clipforge/core build && pnpm --filter @clipforge/cli build && pnpm --filter @clipforge/api build && pnpm --filter @clipforge/web build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @clipforge/core test && pnpm --filter @clipforge/api test",
+    "cli": "pnpm --filter @clipforge/cli exec tsx src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}
