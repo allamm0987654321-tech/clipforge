@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/inspectorpanel.tsx","./src/components/mediabin.tsx","./src/components/renderqueue.tsx","./src/components/topbar.tsx","./src/components/videomonitor.tsx","./src/components/waveformtimeline.tsx","./src/lib/api.ts","./src/lib/timecode.ts","./src/lib/types.ts"],"version":"5.9.3"}
